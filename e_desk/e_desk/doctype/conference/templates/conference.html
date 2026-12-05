@@ -1439,7 +1439,7 @@
             </div>
         </div>
     </div>
-
+    {% if participant_status == "Approved" %}
     <!-- MAIN SECTION TABS -->
     <ul class="nav event-tabs" id="mainTabs" role="tablist">
         <li class="nav-item" role="presentation">
@@ -1489,7 +1489,7 @@
         </li>
         {% endif %}
         {% endif %}
-
+        
     </ul>
 
     <div class="tab-content event-tab-content">
@@ -1616,6 +1616,8 @@
         <p class="agenda-empty mb-0">No agenda added.</p>
     </div>
     {% endif %}
+    {% endif %}
+
 
 </div>
 

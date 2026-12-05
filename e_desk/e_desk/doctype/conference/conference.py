@@ -99,7 +99,7 @@ class Conference(WebsiteGenerator):
 		context.show_e_ticket = bool(
 			end_date
 			and now <= end_date
-			and context.participant_status in ("Registered", "Approved")
+			and context.participant_status == "Approved"
 		)
 		context.is_registration_closed = bool(
 			self.registration_close_date
